@@ -1,36 +1,26 @@
-# 王艺凝 · Yining Wang
+# Hi, I’m Yining Wang 王艺凝
 
-> 信息管理与信息系统（南京大学）· 把 AI 做成能用的工具
+I study Information Management and Information Systems at Nanjing University. I build tools for students and write about what I learn along the way. [中文主页](https://github.com/YiningWang32/YiningWang32/blob/main/README.zh-CN.md)
 
-- 内容创作：公众号「提拉柠苏」、小红书「N1ng」、抖音「提拉柠苏的随想」，有视频跑过十万播放
-- 关注方向：AI Agent 工具链、知识组织
+During finals, I opened Bilibili to find a probability lecture and got distracted before I could type a word. That’s how [OnePage Focus](https://github.com/YiningWang32/OnePageFocus) started. I wanted the search box without the feed.
 
-## 项目
+## What I’m building
 
-| 项目                                                                               | 做了什么                                                                                         | 用了什么                                |
-| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------- |
-| [bili2HTML](https://github.com/YiningWang32/bili2HTML)                           | 一条 B 站链接 → 一份自包含 HTML 图文总结。绕开 yt-dlp 的 412 风控直取 720p 直链，Whisper 转写、场景检测截帧、时间戳对齐，已跑过 5 门课程与讲座 | Python · Whisper · ffmpeg · B 站 API |
-| [gen-sw-notes](https://github.com/YiningWang32/gen-sw-notes)                     | 《生成式软件工程》课程笔记与图文版，含一套按「知识边界」分级的中文注释体系（前置补丁 / 人话翻译 / 知识边界 / 类比 / 例子）                          | Markdown · HTML · GitHub Pages      |
-| [course-knowledge-graph](https://github.com/YiningWang32/course-knowledge-graph) | 课程知识图谱社区：教材内容抽成图谱，接大模型做 Graph RAG 问答                                                         | Flask · Neo4j · LLM                 |
-| [NJU-judge-teaching](https://github.com/YiningWang32/NJU-judge-teaching)         | 评教页面批量勾选，省掉每学期重复点击（合作）                                                                       | JavaScript                          |
+| Project | What you can do with it |
+| --- | --- |
+| [OnePage Focus](https://github.com/YiningWang32/OnePageFocus) | Search Bilibili and Xiaohongshu without scrolling through recommendations. Pick a study tab and the browser brings you back when you switch away. |
+| [bili2HTML](https://github.com/YiningWang32/bili2HTML) | Turn a recorded lecture into illustrated notes. Whisper timestamps the transcript and FFmpeg captures slide changes, so you can read an explanation next to its diagram. |
+| [Generative Software Engineering Notes](https://github.com/YiningWang32/gen-sw-notes) | Follow six lectures in Chinese from the perspective of a humanities student learning about AI agents. I leave in the questions I got stuck on. |
+| [Course Knowledge Graph](https://github.com/YiningWang32/course-knowledge-graph) | Explore how 45 concepts connect six courses. Ask a question in Chinese and check which graph nodes informed the answer. |
 
-## 本地在使用的工作流
+**How I work.** AI writes much of the code in my projects. I decide what the tool should do, test it on my own coursework and revise it when the results fall short. I also contribute fixes to tools I use, including [a proposal to keep OpenScreen’s teleprompter visible over full-screen Mac apps](https://github.com/getopenscreen/openscreen/pull/1819).
 
-- **播客逐字稿流水线**：Whisper 转写 + ECAPA 声纹分离，产出带说话人标签的中英对照阅读器（音频同步、划词生词本）
-- **活动/社团招新邮件流水线**：报名表 → 分批发信 → 回收时段 → 自动排期 → 名单整合，处理过 150 人以上规模
-- **MCP + Agent**：吃过的饭记进 Notion，用 MCP 接进 Agent 分析口味；微信读书的划线、笔记同样接入，让 AI 掌握我的长期上下文
+## On campus
 
-## 技术能力
+- **AI hackathon.** I helped run participant communications for the Nanjing University round with Datawhale. I managed a first-round group of 450+ members and wrote a guide covering arrival, rules and the competition schedule.
+- **Student exchange.** I hosted a bilingual event for 50+ students and wrote the recap in English and Chinese. For club recruitment, I used an AI agent to organize 122 applications across two rounds and coordinate interviews.
+- **Writing and video.** I share study notes and short videos on WeChat (提拉柠苏), Xiaohongshu (N1ng) and Douyin (提拉柠苏的随想). One of my videos reached over 100,000 views.
 
-- **Python**：掌握基本语法；从零写复杂逻辑靠 AI。
-- **SQL**：这学期在学（数据库系统概论），会写基础查询。
+If you’re building a study tool or planning a hands-on workshop for students, I’d love to hear what you’re working on.
 
-> 上面表格里的项目，代码主要由 AI 写，我负责定标准、验结果、把流程固化下来。
-
-## 联系
-
-📮 <366958855@qq.com>　｜　公众号：提拉柠苏
-
----
-
-<sub>本页随项目进展更新。</sub>
+[Email me](mailto:366958855@qq.com)
